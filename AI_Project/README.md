@@ -1,0 +1,29 @@
+References:
+human-vs-ai_orig.png retrieved from https://www.physiowizard.com/blogs-content/artificial-intelligence-vs-human-intelligence-in-healthcare
+
+Run in terminal:
+# make enviroment
+python -m venv venv
+# activate the enviroment
+venv\Scripts\activate
+# install the packages
+pip install -r requirements.txt
+# run the app
+streamlit run app.py
+# stop the app
+ctrl+c
+
+More documentation to customize a streamlit app:
+https://docs.streamlit.io/
+
+This app was developed in PyCharm 2021.3.1 Community Ed on Windows 11 using an isolated virtual environment.
+Python 3.9.5
+The model was developed and packaged using the accompanying Jupyter notebooks.
+
+Citation Requirement:
+If you use this dataset or code in your research, please cite the following paper:
+
+A. A. Bataineh, R. Sickler, K. Kurcz, and K. Pedersen, “AI-Generated vs. Human Text: Introducing a New Dataset for Benchmarking and Analysis,” IEEE Transactions on Artificial Intelligence, doi: 10.1109/TAI.2025.3544183.
+
+Rachel Sickler
+NUARI 2023
