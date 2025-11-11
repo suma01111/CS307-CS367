@@ -22,7 +22,7 @@ model = load_model()
 # -----------------------------
 # Page Header
 # -----------------------------
-st.markdown("<h1 style='text-align:center;'>🤖 AI or Human? 👩‍💻</h1>", unsafe_allow_html=True)
+st.markdown("<h1 style='text-align:center;'> AI or Human? </h1>", unsafe_allow_html=True)
 
 # -----------------------------
 # Cached image loading
@@ -49,7 +49,7 @@ def clear_text():
 def submit():
     user_text = st.session_state.get("text", "").strip()
     if not user_text:
-        st.warning("⚠️ Please enter some text first!")
+        st.warning(" Please enter some text first!")
         return
 
     processed_text = clean_text(user_text)
@@ -63,14 +63,14 @@ def submit():
     human_confidence = round(proba[0] * 100, 2)
 
     # Output
-    st.markdown("### 📝 Text Entered:")
+    st.markdown("###  Text Entered:")
     st.write(user_text)
 
     st.markdown("---")
     if prediction == 1:
-        st.markdown(f"### 🤖 **AI-Written Text** (Confidence: {ai_confidence}%)")
+        st.markdown(f"###  **AI-Written Text** (Confidence: {ai_confidence}%)")
     else:
-        st.markdown(f"### 👩‍💻 **Human-Written Text** (Confidence: {human_confidence}%)")
+        st.markdown(f"###  **Human-Written Text** (Confidence: {human_confidence}%)")
 
     clear_text()
 
@@ -86,6 +86,6 @@ st.text_area(
 
 col1, col2 = st.columns([0.4, 1])
 with col1:
-    st.button("🚀 Submit", on_click=submit)
+    st.button(" Submit", on_click=submit)
 with col2:
-    st.button("🧹 Clear", on_click=clear_text)
+    st.button(" Clear", on_click=clear_text)
